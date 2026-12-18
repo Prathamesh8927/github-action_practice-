@@ -2,7 +2,7 @@
 name: Auto linter
 on :
   push:
-    paths: "*.py"
+    paths: "**.py"
     
 jobs:
   code:
@@ -10,4 +10,4 @@ jobs:
 
     steps:
       - name: Checkout/clone the code
-        uses:  action/checkout@v7
+        uses:  action/checkout@v4
