@@ -1,0 +1,13 @@
+#whenver change the py code lint chack syntax, spelling, intendation
+name: Auto linter
+on :
+  push:
+    paths: "*.py"
+    
+jobs:
+  code:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout/clone the code
+        uses:  action/checkout@v7
