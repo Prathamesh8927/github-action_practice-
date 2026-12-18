@@ -4,7 +4,7 @@ def main():
     total = sum(numbers)
     print(f"Sum of list: {total}")  # Output: 150
 
-    # 2. Sum with a starting offset value
+    
     total_with_offset = sum(numbers, 100)
     print(f"Sum with start=100: {total_with_offset}")  # Output: 250
 
