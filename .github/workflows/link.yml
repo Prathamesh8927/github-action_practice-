@@ -11,10 +11,10 @@ jobs:
 
     steps:
       - name: Checkout/clone the code
-        uses:  action/checkout@v4
+        uses:  actions/checkout@v4
 #for install linting tool
       - name:  install Linters
         run: pip install ruff
 #this step will run the linter 
       - name: check file for linting
-        run: ruff check.
+        run: ruff check .
