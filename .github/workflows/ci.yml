@@ -28,7 +28,7 @@ jobs:
             run: npm ci
             
           - name: Install ESLint and Prettier
-            run: npm install --save-dev eslint prettier
+            run: npm install --save-dev eslint @eslint/js prettier
             
           - name: Run linters
             uses: wearerequired/lint-action@v3
