@@ -7,7 +7,18 @@ on:
       branches: [main]
 
 jobs:
+    code-lint:
+        runs-on: ubuntu-latest
+        steps:
+          - name: checkout code
+            uses: actions/checkout@v4
+
+          - name: check code syntax
+
+
+    
     build-and-push:
+      needs: [code-lint]
       runs-on: ubuntu-latest
       steps:
         - name: Checkout code
@@ -23,4 +34,4 @@ jobs:
           uses: docker/build-and-push-actions@v7
           with:
               push: true
-              tags: ${{vars.DOCKERHUB_USERNAME}}/github-action-practice:latest
+              tags: ${{vars.DOCKERHUB_USERNAME}}/github-action-practice/.github/app.py:latest
