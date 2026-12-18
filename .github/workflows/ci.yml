@@ -13,7 +13,7 @@ jobs:
         - name: Checkout code
           uses: actions/checkout@v4
 
-        - name: Docker setup[Login}
+        - name: Docker setup[Login]
           uses: docker/login-action@v4
           with:
               username: ${{vars.DOCKERHUB_USERNAME}}
