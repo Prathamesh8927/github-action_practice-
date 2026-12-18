@@ -26,7 +26,10 @@ jobs:
       # ESLint and Prettier must be in `package.json`
           - name: Install Node.js dependencies
             run: npm ci
-
+            
+          - name: Install ESLint and Prettier
+            run: npm install --save-dev eslint prettier
+            
           - name: Run linters
             uses: wearerequired/lint-action@v3
             with:
