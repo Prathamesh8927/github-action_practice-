@@ -11,3 +11,6 @@ jobs:
     steps:
       - name: Checkout/clone the code
         uses:  action/checkout@v4
+
+      - name:  install Linters
+        run: pip install ruff
