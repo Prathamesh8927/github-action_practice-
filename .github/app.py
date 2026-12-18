@@ -14,8 +14,6 @@ def main():
         user_numbers = [float(x) for x in user_input.split()]
         print(f"Sum of user input: {sum(user_numbers)}")
 
-    # 4. Sum numbers from a text file (one number per line)
-    # Create a sample file first for demonstration
     with open("numbers.txt", "w") as f:
         f.write("12.5\n7.5\ninvalid_line\n30\n")
 
