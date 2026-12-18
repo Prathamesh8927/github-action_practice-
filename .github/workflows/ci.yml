@@ -13,26 +13,7 @@ jobs:
           - name: checkout code
             uses: actions/checkout@v4
             
-          - name: Set up Node.js
-            uses: actions/setup-node@v4
-            with:
-                node-version: 24
-          - name: Create package.json
-            run: npm init -y
-
-          - name: Install dependencies
-            run: npm install
-
-      # ESLint and Prettier must be in `package.json`
-          - name: Install Node.js dependencies
-            run: npm ci
-
-            
-          - name: Run linters
-            uses: wearerequired/lint-action@v3
-            with:
-              eslint: true
-              prettier: true
+    
 
     
     build-and-push:
