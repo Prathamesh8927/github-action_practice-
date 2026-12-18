@@ -1,7 +1,7 @@
 def main():
     
     numbers = [10, 20, 30, 40, 50]
-    final = sum(numbers)
+    total = sum(numbers)
     print(f"Sum of list: {total}")  # Output: 150
 
     
