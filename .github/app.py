@@ -1,5 +1,5 @@
 def main():
-    # 1. Sum a list of numbers using the built-in sum() function
+    
     numbers = [10, 20, 30, 40, 60]
     total = sum(numbers)
     print(f"Sum of list: {total}")  # Output: 150
