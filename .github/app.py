@@ -1,6 +1,6 @@
 def main():
     
-    numbers = [10, 20, 30, 40, 60]
+    numbers = [10, 20, 30, 40, 50]
     total = sum(numbers)
     print(f"Sum of list: {total}")  # Output: 150
 
