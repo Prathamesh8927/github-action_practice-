@@ -8,7 +8,7 @@ def main():
     total_with_offset = sum(numbers, 100)
     print(f"Sum with start=100: {total_with_offset}")  # Output: 250
 
-    # 3. Sum numbers entered by the user
+    
     user_input = input("Enter numbers separated by spaces: ")
     if user_input.strip():
         user_numbers = [float(x) for x in user_input.split()]
