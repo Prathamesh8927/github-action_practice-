@@ -17,12 +17,9 @@ jobs:
             - name: install npm packages
               run: npm install node
 
-        
-
-            
-    
 
     backend:
+        needs: [frontend]
         runs-on: ubuntu-latest
         steps:
             - name: test
