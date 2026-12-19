@@ -15,7 +15,7 @@ jobs:
               uses: actions/setup-node@v4
 
             - name: install npm packages
-              run: npm install
+              run: npm install && npm run dev
 
             - name: Run linter
               run: npm linter
