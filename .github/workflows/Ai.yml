@@ -1,7 +1,7 @@
 name: AI
 on:
     push:
-        branches: [advanced]
+        branches: [main]
 
 jobs:
 
