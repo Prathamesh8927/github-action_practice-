@@ -18,7 +18,7 @@ jobs:
               run: npm install node
 
             - name: Run linter
-              run: npm linter
+              run: npm run lint
 
             - name: Run test
               run: npm run test
