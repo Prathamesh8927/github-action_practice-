@@ -9,7 +9,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: lint
-              uses: actions/checkout@v7
+              uses: actions/checkout@v4
 
             - name: setup node
               uses: actions/setup-node@v4
