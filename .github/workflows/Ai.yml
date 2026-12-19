@@ -1,0 +1,26 @@
+name: AI
+on:
+    push:
+        branches:[advanced]
+
+jobs:
+
+    frontend:
+        runs-on: ubuntu-latest
+        steps:
+            - name: lint
+              uses: actions/checkout@v7
+
+            - name: setup node
+              uses: actions/setup-node@v4
+
+            - name: install npm packages
+              run: npm Ai
+
+            - name: Run linter
+              run: npm linter
+
+            - name: Run test
+              run: npm run test
+
+              
