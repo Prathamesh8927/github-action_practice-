@@ -4,7 +4,7 @@ name: CD
 
 on:
     workflow_run:
-        workflows: ['validate']
+        workflows: ['CI']
         types: [completed]
         branches:
             - 'advanced'
@@ -16,8 +16,7 @@ jobs:
             - name: Code checkout
               uses: actions/checkout@v4
 
-            - name: copy ex env to main env
-              run: cp .env.example .env
+        
 
             - name: Docker setup[Login]
               uses: docker/login-action@v3
@@ -27,5 +26,5 @@ jobs:
             
             - name: Deply the container with doctor compass
               run: |
-                  docker composs pull
-                  docker composs up -d
+                  docker compose pull
+                  docker compose up -d
