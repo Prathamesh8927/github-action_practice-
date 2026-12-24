@@ -14,7 +14,7 @@ jobs:
         runs-on: self-hosted
         steps:
             - name: Code checkout
-              uses: action/checkout@v4
+              uses: actions/checkout@v4
 
             - name: copy ex env to main env
               run: cp .env.example .env
@@ -28,4 +28,4 @@ jobs:
             - name: Deply the container with doctor compass
               run: |
                   docker composs pull
-                  docker composs up-d
+                  docker composs up -d
